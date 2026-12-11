@@ -20,6 +20,13 @@ versions of cross-tabulations.
 
 ## Installation
 
+Please note: install_github() is now deprecated for newer versions, please do the following to install the gdslStats package:
+
+``` r
+pak::pak("thompsonresearch/gdslStats")
+library(gdslStats)
+```
+
 You can install the most recent development version of gdslStats from
 [GitHub](https://github.com/) with:
 
